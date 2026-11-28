@@ -8,6 +8,7 @@
 | GitHub Repository | [milkpufftw-arch/SafeTube](https://github.com/milkpufftw-arch/SafeTube) |
 | 開發版本 | 初版開發快照，尚無正式版本標籤。 |
 | 本階段開發分支 | `codex/project-management-handoff`。已推送並核對遠端 SHA，也是首次推送後 GitHub 回報的預設分支。可用 `git ls-remote --symref origin` 查目前遠端分支與 SHA。 |
+| `main` 起點 | 經擁有者確認，已推送並核對初版程式提交 `9d23c5131f3f63c68096eb474dc9f476bc20e86c`。 |
 | 技術架構 | Google Sheets A–H 欄、綁定試算表的 Apps Script、單檔 HTML/CSS/JavaScript、YouTube IFrame Player API 和 oEmbed。 |
 | 正式部署 | 尚未確認有正式網站或正式 Apps Script 部署。本專案沒有已驗證的正式網址。 |
 
@@ -16,7 +17,7 @@
 - 已完成初版試算表初始化、嚴格白名單與 Video ID 解析、待審許願、工作人員快速上架、同影片查重及 oEmbed 失敗時的預設值。許願人與交接欄位不會出現在公開 API。
 - 已完成繁中觸控版面、初次清單洗牌、分類與分齡篩選、標題及頻道搜尋、沙盒播放、播完與錯誤處理、休息計時與工作人員解鎖。
 - 已完成部署與平板鎖定手冊，以及本輪管理、保存與交接文件。初版三個檔案納入保存範圍，功能與部署設定維持原樣。
-- 交接分支已保存。待擁有者確認 `main` 的初始基準後建立 PR，供審閱。當前遠端沒有 `main`，且本次雲端網路拒絕 `api.github.com` 請求。沒有另行進行的產品功能開發。
+- 交接分支與 `main` 起點均已保存。交接文件可對 `main` 建立 PR。此次雲端網路拒絕 `api.github.com` 請求，PR 尚待建立與審閱。[GitHub 比較與建立 PR](https://github.com/milkpufftw-arch/SafeTube/compare/main...codex/project-management-handoff?expand=1)
 
 若接手環境無法以 `main` 開啟，請使用 `git clone --branch codex/project-management-handoff https://github.com/milkpufftw-arch/SafeTube.git` 取得交接版本。若在 Codex 選擇儲存庫分支，先選已查證存在的遠端分支。
 
@@ -46,6 +47,6 @@
 
 ## 最近成果與下一階段
 
-最近一次重要成果為初版應用的原樣保存，以及建立適用於後續任務的分支、測試、提交、推送驗證、交接及備份規範。若遠端尚無 `main`，由擁有者決定基準分支的初始化，再進行 PR 審閱。
+最近一次重要成果為確認初版應用已保存於 `main`，並在開發分支保留適用於後續任務的分支、測試、提交、推送驗證、交接及備份規範。下一步是建立交接文件的 PR，交由擁有者審閱。
 
 下一階段優先於獨立測試環境驗證匿名 Apps Script、實際 YouTube 播放與實體平板限制。依驗收結果處理發現的相容性問題，再由機構決定正式發布。後續可把模擬測試整理為儲存庫內的可重跑測試，以便不同環境接續。
