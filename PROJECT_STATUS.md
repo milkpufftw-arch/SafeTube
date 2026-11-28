@@ -7,7 +7,7 @@
 | 名稱與用途 | SafeTube 小家影音館，供兒少安置機構 7–12 歲共用平板瀏覽審核過的影片，並提出許願。 |
 | GitHub Repository | [milkpufftw-arch/SafeTube](https://github.com/milkpufftw-arch/SafeTube) |
 | 開發版本 | 初版開發快照，尚無正式版本標籤。 |
-| 本階段開發分支 | `codex/project-management-handoff`。實際遠端分支與 commit 請執行 `git ls-remote --symref origin` 確認。開始本次交接工作時遠端尚無任何分支，本機也沒有 commit。 |
+| 本階段開發分支 | `codex/project-management-handoff`。已推送並核對遠端 SHA，也是首次推送後 GitHub 回報的預設分支。可用 `git ls-remote --symref origin` 查目前遠端分支與 SHA。 |
 | 技術架構 | Google Sheets A–H 欄、綁定試算表的 Apps Script、單檔 HTML/CSS/JavaScript、YouTube IFrame Player API 和 oEmbed。 |
 | 正式部署 | 尚未確認有正式網站或正式 Apps Script 部署。本專案沒有已驗證的正式網址。 |
 
@@ -16,7 +16,9 @@
 - 已完成初版試算表初始化、嚴格白名單與 Video ID 解析、待審許願、工作人員快速上架、同影片查重及 oEmbed 失敗時的預設值。許願人與交接欄位不會出現在公開 API。
 - 已完成繁中觸控版面、初次清單洗牌、分類與分齡篩選、標題及頻道搜尋、沙盒播放、播完與錯誤處理、休息計時與工作人員解鎖。
 - 已完成部署與平板鎖定手冊，以及本輪管理、保存與交接文件。初版三個檔案納入保存範圍，功能與部署設定維持原樣。
-- 進行中項目為交接分支的 GitHub 保存及 PR 審閱。實際遠端狀態以 GitHub 查詢和交付報告為準。沒有另行進行的產品功能開發。
+- 交接分支已保存。待擁有者確認 `main` 的初始基準後建立 PR，供審閱。當前遠端沒有 `main`，且本次雲端網路拒絕 `api.github.com` 請求。沒有另行進行的產品功能開發。
+
+若接手環境無法以 `main` 開啟，請使用 `git clone --branch codex/project-management-handoff https://github.com/milkpufftw-arch/SafeTube.git` 取得交接版本。若在 Codex 選擇儲存庫分支，先選已查證存在的遠端分支。
 
 ## 外部服務與設定
 
