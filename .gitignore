@@ -1,0 +1,28 @@
+# 機構本機設定、憑證與工作副本
+.env
+.env.*
+!.env.example
+.clasprc.json
+.clasp.json
+credentials.json
+credentials.*.json
+client_secret*.json
+service-account*.json
+token.json
+*.pem
+*.key
+*.p12
+Code.local.gs
+index.local.html
+
+# 試算表匯出、個案資料及本機備份請存入以下目錄
+/private/
+/exports/
+/backups/
+
+# 編輯器、作業系統與本機測試輸出
+.DS_Store
+Thumbs.db
+/node_modules/
+/playwright-report/
+/test-results/
